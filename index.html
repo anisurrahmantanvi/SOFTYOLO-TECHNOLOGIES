@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>SOFTYOLO TECHNOLOGIES</title>
+  <meta name="description" content="SOFTYOLO TECHNOLOGIES is a software company. We make iConnecto, a social app, and iCell, a calling and messaging app." />
+  <meta name="theme-color" content="#1B1A3D" />
+  <meta property="og:title" content="SOFTYOLO TECHNOLOGIES" />
+  <meta property="og:description" content="We make the apps people talk through: iConnecto and iCell." />
+  <meta property="og:type" content="website" />
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Public+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <a class="skip" href="#products">Skip to the apps</a>
+
+  <header class="bar">
+    <a class="brand" href="./" aria-label="SOFTYOLO TECHNOLOGIES, home">
+      <!-- Put your logo in this folder as logo.png (square, at least 256 px). Until then, the yolk mark below is shown. -->
+      <img class="brand__logo" src="logo.png" alt="" width="40" height="40" onerror="this.hidden=true;this.nextElementSibling.hidden=false" />
+      <svg class="brand__mark" viewBox="0 0 64 64" width="40" height="40" aria-hidden="true" hidden><rect width="64" height="64" rx="16" fill="#1B1A3D"/><circle cx="32" cy="33" r="19" fill="#FFB81C"/><ellipse cx="25" cy="25" rx="5" ry="3.2" fill="#fff" opacity=".55" transform="rotate(-30 25 25)"/></svg>
+      <span class="brand__name">SOFTYOLO <span>TECHNOLOGIES</span></span>
+    </a>
+    <nav class="bar__nav" aria-label="Main">
+      <a href="#products">Apps</a>
+      <a href="#approach">How we build</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero__text">
+        <h1>We make the apps people talk through.</h1>
+        <p class="lead">SOFTYOLO TECHNOLOGIES is a software company. Our first two products, iConnecto and iCell, let people post, chat and call from an Android phone or a browser.</p>
+        <p class="hero__actions">
+          <a class="btn btn--yolk" href="#products">See our apps</a>
+          <a class="btn btn--line" href="#contact">Contact us</a>
+        </p>
+      </div>
+      <div class="hero__art" aria-hidden="true">
+        <div class="yolk"></div>
+        <img class="hero__icon hero__icon--a" src="assets/iconnecto.png" alt="" width="220" height="220" />
+        <img class="hero__icon hero__icon--b" src="assets/icell.png" alt="" width="190" height="190" />
+      </div>
+    </section>
+
+    <section id="products" class="products" aria-labelledby="products-title">
+      <h2 id="products-title" class="sr">Our apps</h2>
+
+      <article class="app app--connecto">
+        <div class="app__icon"><img src="assets/iconnecto.png" alt="iConnecto logo" width="180" height="180" loading="lazy" /></div>
+        <div class="app__body">
+          <h3>iConnecto</h3>
+          <p>A social app for sharing posts, chatting and meeting people. Talk in private chats or in communities, and call by voice or video.</p>
+          <ul class="facts">
+            <li>Posts, comments and reactions</li>
+            <li>Private chats with photos and voice messages</li>
+            <li>Voice and video calls</li>
+            <li>Safe Deal: an iConnecto admin joins a deal as a mediator</li>
+            <li>A free AI assistant you can ask anything</li>
+          </ul>
+          <p class="app__links">
+            <a class="btn btn--ink" href="https://anisurrahmantanvi.github.io/iconnecto/">Open iConnecto</a>
+            <a class="textlink" href="https://github.com/anisurrahmantanvi/iconnecto/raw/built-apk/iConnecto.apk">Download the Android app (APK)</a>
+          </p>
+        </div>
+      </article>
+
+      <article class="app app--cell">
+        <div class="app__icon"><img src="assets/icell.png" alt="iCell logo" width="180" height="180" loading="lazy" /></div>
+        <div class="app__body">
+          <h3>iCell</h3>
+          <p>A calling and messaging app you can use on its own. Join with an email, find people by username, and decide who can see when you are online.</p>
+          <ul class="facts">
+            <li>Voice and video calls</li>
+            <li>Messages, photos, and view-once photos that disappear after one look</li>
+            <li>Live location that stops by itself when the timer ends</li>
+            <li>Block people, and control who sees your last seen</li>
+            <li>Delete your account from Settings any time</li>
+          </ul>
+          <p class="app__links">
+            <a class="btn btn--ink" href="https://anisurrahmantanvi.github.io/iCell/">Open iCell</a>
+            <a class="textlink" href="https://github.com/anisurrahmantanvi/iCell/raw/built-apk/iCell.apk">Download the Android app (APK)</a>
+          </p>
+        </div>
+      </article>
+    </section>
+
+    <section id="approach" class="approach" aria-labelledby="approach-title">
+      <h2 id="approach-title">How we build</h2>
+      <dl class="rules">
+        <div>
+          <dt>Phone first</dt>
+          <dd>We design for an Android phone on a normal mobile connection, then make sure the same app works in a browser.</dd>
+        </div>
+        <div>
+          <dt>You stay in control</dt>
+          <dd>In iCell, people can block others, hide their online status, send photos that can be opened only once, and delete their own account from Settings.</dd>
+        </div>
+        <div>
+          <dt>Checked on every change</dt>
+          <dd>Each update to our code goes through automatic security scans, and our app signing keys are kept out of the code.</dd>
+        </div>
+        <div>
+          <dt>Code you can read</dt>
+          <dd>The source code of our apps is public on GitHub, so anyone can look at how they work.</dd>
+        </div>
+      </dl>
+    </section>
+
+    <section id="about" class="about" aria-labelledby="about-title">
+      <h2 id="about-title">About</h2>
+      <div class="about__text">
+        <p>SOFTYOLO TECHNOLOGIES builds software for people who want to stay in touch. The company was started by Anisur Rahman, who builds products with the help of AI tools and ships them one feature at a time.</p>
+        <p>We release a feature only when it works. Anything not ready yet is marked &ldquo;Coming soon&rdquo; in the apps, never shown as if it were finished.</p>
+      </div>
+    </section>
+
+    <section id="contact" class="contact" aria-labelledby="contact-title">
+      <h2 id="contact-title">Contact</h2>
+      <p>Found a bug, a security problem, or want to work with us? Tell us through GitHub.</p>
+      <p class="contact__links">
+        <a class="btn btn--yolk" href="https://github.com/anisurrahmantanvi/iconnecto/issues">Report an issue</a>
+        <a class="btn btn--line-light" href="https://github.com/anisurrahmantanvi">Visit us on GitHub</a>
+      </p>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <p>&copy; <span id="yr">2026</span> SOFTYOLO TECHNOLOGIES. iConnecto and iCell are products of SOFTYOLO TECHNOLOGIES.</p>
+  </footer>
+  <script>document.getElementById('yr').textContent = new Date().getFullYear()</script>
+</body>
+</html>
