@@ -120,3 +120,4 @@ a { color: inherit; }
 @media (max-width: 480px) { .bar { flex-wrap: wrap; row-gap: 4px; } .bar__nav { gap: 0; margin-left: -8px; } .bar__nav a { padding: 6px 10px; font-size: .95rem; } }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .btn, .hero__icon { transition: none; } .btn:hover { transform: none; } .hero__art:hover .hero__icon--a { transform: rotate(-7deg); } .hero__art:hover .hero__icon--b { transform: rotate(6deg); } }
 [hidden] { display: none !important; }
+.about__logo { display: block; width: min(100%, 360px); height: auto; margin-top: 28px; border-radius: 20px; box-shadow: 0 10px 30px rgba(15,23,42,.18); }
